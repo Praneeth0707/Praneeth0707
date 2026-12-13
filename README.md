@@ -14,7 +14,6 @@ I build practical software across AI-powered learning, data analysis, and web ap
 | **PulseGuard** | Monitors API logs and detects suspicious traffic and anomalies. | [Live demo](https://pluseguard-gcatfzr4ycpzkvazm55tfe.streamlit.app/) · [Source](https://github.com/Praneeth0707/pluseguard) |
 | **QuantLens** | Backtests trading strategies and analyzes portfolio risk. | [Live demo](https://quantlens-0707.streamlit.app/) · [Source](https://github.com/Praneeth0707/quantlens) |
 | **DocuMind AI** | Turns PDFs and study material into explanations, summaries, and quizzes. | [Live demo](https://documind-ai-hxdls3xqmypsehqfeacsyl.streamlit.app/) · [Source](https://github.com/Praneeth0707/documind-ai) |
-| **SkillAtlas** | Beginner-friendly learning paths built as a college project. | [Live demo](https://skillatlas-lovat.vercel.app/) · Private source repository |
 
 ## Coding practice
 
