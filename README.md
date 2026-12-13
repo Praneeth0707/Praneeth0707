@@ -4,7 +4,7 @@
 
 I build practical software across AI-powered learning, data analysis, and web applications. I enjoy taking projects from an idea to a working, deployed product, and I’m currently looking for entry-level opportunities where I can keep learning and contribute.
 
-**[Portfolio](https://portfolio0707.vercel.app/)** · **[GitHub repositories](https://github.com/Praneeth0707?tab=repositories)** · **[Email](mailto:praneeth0725@gmail.com)**
+**[Portfolio site](https://portfolio0707.vercel.app/)** · **[Portfolio source](https://github.com/Praneeth0707/portfolio)** · **[GitHub repositories](https://github.com/Praneeth0707?tab=repositories)** · **[Email](mailto:praneeth0725@gmail.com)**
 
 ## Featured projects
 
